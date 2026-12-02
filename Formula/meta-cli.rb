@@ -5,12 +5,12 @@
 class MetaCli < Formula
   desc "CLI for reading/writing Screwdriver project metadata"
   homepage "https://github.com/screwdriver-cd/meta-cli"
-  version "0.0.92"
+  version "0.0.93"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/screwdriver-cd/meta-cli/releases/download/v0.0.92/meta-cli_darwin_amd64"
-      sha256 "27be38d371b88055c2db7eeffbcfea1de9d3b195fdcc5ca200526821244fa7da"
+      url "https://github.com/screwdriver-cd/meta-cli/releases/download/v0.0.93/meta-cli_darwin_amd64"
+      sha256 "e3485e604acbff5d321d1f5e11be0b4a9e83367f27653e1b782ec117753aa182"
 
       define_method(:install) do
         bin.install File.basename(@stable.url) => "meta"
@@ -24,8 +24,8 @@ class MetaCli < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/screwdriver-cd/meta-cli/releases/download/v0.0.92/meta-cli_darwin_arm64"
-      sha256 "5d9d336e65894307c43e46350ac7c02c533c4af1cd59769b45456f1cbc07eac9"
+      url "https://github.com/screwdriver-cd/meta-cli/releases/download/v0.0.93/meta-cli_darwin_arm64"
+      sha256 "5033e44ddc27ea0ca016e15b0ad9b23f9ac253c07753a5198f4bfb3dad2cb849"
 
       define_method(:install) do
         bin.install File.basename(@stable.url) => "meta"
@@ -42,8 +42,8 @@ class MetaCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/screwdriver-cd/meta-cli/releases/download/v0.0.92/meta-cli_linux_amd64"
-      sha256 "40ea64d99e61e454f3624d04bed3ec79ec87e4b6fe188e89e521690198357fab"
+      url "https://github.com/screwdriver-cd/meta-cli/releases/download/v0.0.93/meta-cli_linux_amd64"
+      sha256 "0fcbef863e825cee0674e805839236a8c2807dff3d8cb1fe9bc005168abc6c9c"
       define_method(:install) do
         bin.install File.basename(@stable.url) => "meta"
         ohai 'Notice', <<~EOL
@@ -56,8 +56,8 @@ class MetaCli < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/screwdriver-cd/meta-cli/releases/download/v0.0.92/meta-cli_linux_arm64"
-      sha256 "4e34fb2d7d8e2d357407c78a20760f9611c9d72d4ddaa5cf5b01c8e64b7d4292"
+      url "https://github.com/screwdriver-cd/meta-cli/releases/download/v0.0.93/meta-cli_linux_arm64"
+      sha256 "9e71c08875d92eee84a4de09ebd4529fdfbeca3df54e7eeff96a438cff391df4"
       define_method(:install) do
         bin.install File.basename(@stable.url) => "meta"
         ohai 'Notice', <<~EOL
